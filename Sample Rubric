@@ -1,0 +1,7 @@
+{
+  "accuracy": {
+    "0": "Incorrect",
+    "5": "Partially correct",
+    "10": "Fully correct"
+  }
+}
