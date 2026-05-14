@@ -1,0 +1,7 @@
+| Metric                | Description                       |
+| --------------------- | --------------------------------- |
+| Accuracy              | Factual correctness               |
+| Reasoning             | Logical structure                 |
+| Clarity               | Communication quality             |
+| Completeness          | Coverage of requested information |
+| Instruction Following | Compliance with task requirements |
